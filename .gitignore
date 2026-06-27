@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+outputs/report*.docx
+outputs/report_word_count.txt

@@ -1,0 +1,20 @@
+[project]
+name = "llobregat-uncertainty-virtual-drilling"
+version = "0.1.0"
+description = "Uncertainty-aware 3D lithological modeling and retrospective virtual drilling in the Llobregat River Delta."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "scipy"
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

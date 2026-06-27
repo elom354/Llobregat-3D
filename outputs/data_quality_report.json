@@ -1,0 +1,75 @@
+{
+  "raw_rows": 31149,
+  "valid_model_rows": 30965,
+  "unique_boreholes": 656,
+  "coordinate_ranges": {
+    "UTM_X": [
+      413508.0,
+      444289.9
+    ],
+    "UTM_Y": [
+      4560422.2,
+      4587407.4
+    ],
+    "Cota": [
+      -244.0,
+      7.0
+    ]
+  },
+  "missing_value_counts": {
+    "Codi": 0,
+    "UTM_X": 0,
+    "UTM_Y": 0,
+    "Cota": 0,
+    "Valor": 0,
+    "Clase": 184
+  },
+  "records_per_original_lithology": {
+    "arcillas y limos": "21441",
+    "arenas": "5087",
+    "gravillas y gravas": "4437",
+    "NaN": "184"
+  },
+  "records_per_standard_lithology": {
+    "clay_silt": 21441,
+    "sand": 5087,
+    "gravel": 4437
+  },
+  "borehole_records_summary": {
+    "count": 656.0,
+    "mean": 47.202743902439025,
+    "std": 30.371994810933685,
+    "min": 2.0,
+    "25%": 26.0,
+    "50%": 46.5,
+    "75%": 61.0,
+    "max": 162.0
+  },
+  "class_imbalance": {
+    "majority_fraction": 0.6924269336347489,
+    "minority_fraction": 0.14329081220733086
+  },
+  "duplicate_records": 0,
+  "spatial_distribution_of_boreholes": {
+    "UTM_X": {
+      "count": 656.0,
+      "mean": 426196.800890244,
+      "std": 6564.792775953546,
+      "min": 413508.0,
+      "25%": 422102.44999999995,
+      "50%": 425250.0,
+      "75%": 429001.0,
+      "max": 444289.9
+    },
+    "UTM_Y": {
+      "count": 656.0,
+      "mean": 4573975.887625,
+      "std": 4825.528362938344,
+      "min": 4560422.2,
+      "25%": 4571410.75,
+      "50%": 4574530.0,
+      "75%": 4576961.0,
+      "max": 4587407.4
+    }
+  }
+}

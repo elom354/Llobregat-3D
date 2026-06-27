@@ -1,0 +1,8 @@
+{
+  "data_download_url": "https://raw.githubusercontent.com/dcabezas98/stratigraphic-3D-modelling/main/data/data.csv",
+  "repository": "https://github.com/dcabezas98/stratigraphic-3D-modelling",
+  "repository_commit_sha": "aa99751eafc49ac83bacdacd0b71473c4d29ba2f",
+  "file_sha256": "51919741538b4020facd82ab37777c7f6f0b2ac1d57fc073f5c30aa3ac8f1d89",
+  "utc_download_timestamp": "2026-06-27T02:50:58.438253+00:00",
+  "local_raw_copy": "outputs/data/raw/llobregat_data.csv"
+}
